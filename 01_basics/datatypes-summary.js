@@ -47,3 +47,38 @@ const myFunction = function() {
 
 console.log(typeof(heros));
 console.log(typeof(myFunction));
+
+
+
+
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// Stack (Primitive) - gives copy
+// Heap (Non-Primitive) - gives reference
+
+
+let youtbeChannel = "MrBeast"
+
+let anotherYtChannel = youtbeChannel
+anotherYtChannel = "PewDiwPie"
+
+console.log(youtbeChannel);
+console.log(anotherYtChannel);
+
+
+
+
+
+
+let userOne = {
+    email : "MrBeast@google.com",
+    upi : "mrbeast@ybl"
+}
+
+let userTwo = userOne
+userTwo.email = "indianhacker@google.com"
+
+console.log(userOne.email);
+console.log(userTwo.email);
+
+
