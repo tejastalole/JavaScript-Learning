@@ -11,7 +11,7 @@ tinderUser.isLoggedIn = false
 // console.log(Object.values(tinderUser)); 
 // console.log(Object.entries(tinderUser));
 
-console.log(tinderUser.hasOwnProperty("isLogged"));
+// console.log(tinderUser.hasOwnProperty("isLogged"));
 
 
 
@@ -73,3 +73,18 @@ const multipleUser = [
 
 
 
+
+
+
+
+const course = {
+    courseName : "js in hindi",
+    price : "999",
+    courseInstructor : "Tejas "
+}
+
+
+// const {courseInstructor} = course
+// const {courseName} = course
+
+// console.log(courseInstructor, courseName);
