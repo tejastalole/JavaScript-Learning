@@ -2,13 +2,13 @@
 
 
 (function chai() {
-    // named IFEE
+    // named IIFE
     console.log(`DB CONNECTED`);
 })();
 
 
 (() => {
-    // withoutname IFEE
+    // withoutname IIFE
     console.log(`DB CONNECTED TWO`);
 })();
 
